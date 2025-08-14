@@ -52,6 +52,7 @@ Cloud storage for images and customized designs.
 Regional settings for language, currency, and local payment methods (Colombia).
 
 </details>
+
 ## 1.2 Product Functions
 The system will have the following main functionalities:
 1. View the catalog of base products (t-shirts and hoodies).
