@@ -50,3 +50,53 @@ The system will have the following main functionalities:
 10. User registration and login.
 11. Manage order history and purchase status.
 12. Administration panel for managing products, orders, and users.
+
+
+
+1.1 Product Perspective
+
+The system is a web-based e-commerce application with an advanced garment customization module.
+
+<details> <summary>📌 System Interfaces</summary>
+
+Connection to payment gateways (e.g., MercadoPago, still to be defined).
+
+Integration with AI APIs for design generation and preview.
+
+Communication with messaging systems (email or push notifications) to confirm orders and provide updates.
+
+</details> <details> <summary>🖥 User Interfaces</summary>
+
+Responsive web interface accessible from mobile and desktop devices.
+
+Interactive graphic tool for garment customization.
+
+</details> <details> <summary>⚙ Hardware Interfaces</summary>
+
+Web server and database hosted on cloud infrastructure.
+
+Client devices with a modern web browser and internet connection.
+
+</details> <details> <summary>💻 Software Interfaces</summary>
+
+Integration with relational databases (MySQL).
+
+Use of web frameworks (Django) and JavaScript libraries for the customization editor.
+
+</details> <details> <summary>🔐 Communication Interfaces</summary>
+
+Secure connections via HTTPS.
+
+Consumption of REST APIs for AI functionality and external services.
+
+</details> <details> <summary>📂 Memory and Operations</summary>
+
+Optimization to handle multiple concurrent requests.
+
+Cloud storage for images and customized designs.
+
+</details> <details> <summary>🌎 Site Adaptation Requirements</summary>
+
+Regional settings for language, currency, and local payment methods (Colombia).
+
+</details>
