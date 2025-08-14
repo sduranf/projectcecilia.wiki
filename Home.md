@@ -16,4 +16,19 @@ Complete the purchase online.
 
 The platform integrates the following in one environment:
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Feature | Description
+-- | --
+Catalog | View available products (t-shirts and hoodies).
+Customization | Modify garment type, size, color, and design.
+Preview | See the design applied to the garment before purchase.
+Shopping Cart | Add and manage selected items.
+Payments | Secure online payment processing.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 
