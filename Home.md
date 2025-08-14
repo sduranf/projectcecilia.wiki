@@ -1,34 +1,52 @@
 Welcome to the P1---tiendaPRO777 wiki!
 
-1. Introduction
+# 1. Introduction
+This document presents the Software Requirements Specification (SRS) for the development of a web platform for the sale and customization of clothing, mainly t-shirts and hoodies. The goal is to offer users an interactive experience where they can select a base product, customize it by uploading their own designs or with the help of an artificial intelligence system, preview the result, and complete the purchase online.
 
-This document presents the Software Requirements Specification (SRS) for the development of a web platform for selling and customizing clothing items, mainly t-shirts and hoodies.
+The system aims to unify in a single environment the product catalog, the customization module, the real-time preview, the shopping cart, and secure payment, ensuring accessibility, scalability, and ease of use for both customers and administrators.
 
-The goal is to provide users with an interactive experience where they can:
+## 1.1 Product Perspective
+The system is an e-commerce web application with an advanced clothing customization module. Its relationship with other products and services includes:
 
-Select a base product.
+### System Interfaces
+- Connection with payment gateways (e.g., MercadoPago, yet to be defined).
+- Integration with artificial intelligence APIs for design generation and preview.
+- Communication with messaging systems (email or push notifications) to confirm orders and updates.
 
-Customize it by uploading their own designs or with AI assistance.
+### User Interfaces
+- Responsive web interface accessible from mobile and desktop devices.
+- Interactive graphic tool for clothing customization.
 
-Preview the result in real-time.
+### Hardware Interfaces
+- Web server and database hosted on cloud infrastructure.
+- Client devices with a modern web browser and internet connection.
 
-Complete the purchase online.
+### Software Interfaces
+- Integration with relational databases (MySQL).
+- Use of web frameworks (Django) and JavaScript libraries for the customization editor.
 
-The platform integrates the following in one environment:
+### Communication Interfaces
+- Secure connections via HTTPS.
+- Consumption of REST APIs for AI functionality and external services.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Feature | Description
--- | --
-Catalog | View available products (t-shirts and hoodies).
-Customization | Modify garment type, size, color, and design.
-Preview | See the design applied to the garment before purchase.
-Shopping Cart | Add and manage selected items.
-Payments | Secure online payment processing.
+### Memory and Operations
+- Optimization to handle multiple concurrent requests.
+- Cloud storage for images and custom designs.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+### Site Adaptation Requirements
+- Regional configuration for language, currency, and local payment methods (Colombia).
 
-
+## 1.2 Product Functions
+The system will have the following main functionalities:
+1. View the catalog of base products (t-shirts and hoodies).
+2. Select size, color, and type of garment.
+3. Upload images or personal designs.
+4. Generate designs through AI guided by questions.
+5. Preview the design applied to the selected garment.
+6. Option to preview on a virtual model or the user’s image.
+7. Add customized products to the shopping cart.
+8. Manage the shopping cart (modify, delete, update quantities).
+9. Secure online payment processing.
+10. User registration and login.
+11. Manage order history and purchase status.
+12. Administration panel for managing products, orders, and users.
