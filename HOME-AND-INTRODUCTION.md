@@ -74,15 +74,16 @@ The system will have the following main functionalities:
 - **Disabilities:** Users with vision-related disabilities may experience difficulty when typing prompts for their potential designs and when viewing these designs.  
 
 ## 1.4 Limitations
-a) **Regulatory policies:** Intellectual property policies and local AI regulation policies.  
-b) **Hardware limitations:** Requirement of a device with internet access.  
-c) **Interfaces to other applications:** Possible connection to integrated APIs for image generation.  
-d) **Parallel operation:** If multiple design options are set to be shown simultaneously, the program may handle various image generation requests at the same time.  
-e) **Audit functions:** Registering generated designs and their respective prompts for quality control.  
-f) **Control functions:** Content moderation to prevent non-shirt images or inappropriate imagery.  
-g) **Signal handshake protocols:** Not applicable.  
-h) **Quality requirements:** Services available at least 95% of the time and less than 5 minutes to display the requested design.  
-i) **Criticality of the application:** Recreational use by the user.  
-j) **Safety and security considerations:** Avoidance of prompts with harmful content.  
-k) **Physical/mental considerations:** Clear UI and instructions for easier use of the program.  
+📝 **Regulatory policies:** Intellectual property policies and local AI regulation policies.  
+💻 **Hardware limitations:** Requirement of a device with internet access.  
+🔌 **Interfaces to other applications:** Possible connection to integrated APIs for image generation.  
+⚡ **Parallel operation:** If multiple design options are set to be shown simultaneously, the program may handle various image generation requests at the same time.  
+📋 **Audit functions:** Registering generated designs and their respective prompts for quality control.  
+🛡️ **Control functions:** Content moderation to prevent non-shirt images or inappropriate imagery.  
+🚫 **Signal handshake protocols:** Not applicable.  
+✅ **Quality requirements:** Services available at least 95% of the time and less than 5 minutes to display the requested design.  
+🎯 **Criticality of the application:** Recreational use by the user.  
+🔒 **Safety and security considerations:** Avoidance of prompts with harmful content.  
+🖥️ **Physical/mental considerations:** Clear UI and instructions for easier use of the program.  
+
 
