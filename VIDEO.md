@@ -1,0 +1,1 @@
+[ALL MEMBERS´S VIDEO](https://youtu.be/8B0SBKIpiws?si=B5dIt9I-4BlZu9PE)
