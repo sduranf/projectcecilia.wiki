@@ -1,4 +1,4 @@
-<img width="1890" height="936" alt="Screenshot 2025-09-08 152136" src="https://github.com/user-attachments/assets/9027ec90-9290-43ca-9ae9-67921b52a622" />
+<img width="1890" height="500" alt="Screenshot 2025-09-08 152136" src="https://github.com/user-attachments/assets/9027ec90-9290-43ca-9ae9-67921b52a622" />
 <img width="1894" height="943" alt="Screenshot 2025-09-08 152153" src="https://github.com/user-attachments/assets/5b4cfcda-27d9-4427-b680-b5b216c0682e" />
 <img width="1849" height="941" alt="Screenshot 2025-09-08 152216" src="https://github.com/user-attachments/assets/9bc01886-5fcd-4eb8-aa00-900b78e43837" />
 <img width="1875" height="330" alt="Screenshot 2025-09-08 152235" src="https://github.com/user-attachments/assets/9e322702-a18f-4286-9fa6-eb449b49d4dd" />
