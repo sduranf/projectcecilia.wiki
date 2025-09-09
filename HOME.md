@@ -17,7 +17,7 @@ This project consists of a **custom clothing e-commerce web application**, where
 
 ## 📂 Wiki Content
 - **Architecture & Data**  
-  - [Deployment Diagram](./Architecture-Deployment)  
+  - [Deployment Diagram](./Deployment Diagram)  
   - [Component Diagram](./Architecture-Components)  
   - [Data Model](./Architecture-DataModel)  
 
