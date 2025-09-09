@@ -19,7 +19,7 @@ This project consists of a **custom clothing e-commerce web application**, where
 - **Architecture & Data**  
   - [Deployment Diagram](./Deployment Diagram)  
   - [Component Diagram](./Component Diagram)  
-  - [Data Model](./Architecture-DataModel)  
+  - [Data Model](./Data Model)  
 
 - **Mockups**  
   - [Main Screens](./MOCKUPS)  
