@@ -22,7 +22,7 @@ This project consists of a **custom clothing e-commerce web application**, where
   - [Data Model](./Architecture-DataModel)  
 
 - **Mockups**  
-  - [Main Screens](./MOCKUPS)  
+  - [Main Screens](./MOCKUP)  
 
 - **Repository & Configuration**  
   - [Execution Instructions](./Repository)  
