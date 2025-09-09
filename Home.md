@@ -1,45 +1,45 @@
-# Proyecto: Tienda de Ropa personalizada **CustomShirt**
+# Project: Custom Clothing Store **CustomShirt**
 
-Bienvenido a la wiki de nuestro proyecto desarrollado en el marco de la materia **Proyecto Integrador 1**, Universidad EAFIT.  
-Aquí encontrarás toda la información relacionada con el diseño, la arquitectura y los avances de la aplicación para la entrega #2.
-
----
-
-## 📌 Descripción del proyecto
-Este proyecto consiste en una **aplicación web de e-commerce para ropa personalizada**, donde los usuarios podrán:
-- Seleccionar tipo de prenda, color y talla.  
-- Subir o generar un diseño con ayuda de IA.  
-- Visualizar cómo quedaría la prenda antes de comprarla.  
-- Usar un carrito de compras con pagos en línea.  
-- Administrar productos y pedidos desde un panel de control.
+Welcome to the wiki of our project developed as part of the course **Proyecto Integrador 1**, Universidad EAFIT.  
+Here you will find all the information related to the design, architecture, and progress of the application for Deliverable #2.
 
 ---
 
-## 📂 Contenido de la Wiki
-- **Arquitectura & Datos**  
-  - [Diagrama de despliegue](./Architecture-Deployment)  
-  - [Diagrama de componentes](./Architecture-Components)  
-  - [Modelo de datos](./Architecture-DataModel)  
+## 📌 Project Description
+This project consists of a **custom clothing e-commerce web application**, where users will be able to:
+- Select type of garment, color, and size.  
+- Upload or generate a design with AI assistance.  
+- Preview how the garment would look before purchase.  
+- Use a shopping cart with online payments.  
+- Manage products and orders from an admin panel.
+
+---
+
+## 📂 Wiki Content
+- **Architecture & Data**  
+  - [Deployment Diagram](./Architecture-Deployment)  
+  - [Component Diagram](./Architecture-Components)  
+  - [Data Model](./Architecture-DataModel)  
 
 - **Mockups**  
-  - [Pantallas principales](./Mockups)  
+  - [Main Screens](./Mockups)  
 
-- **Repositorio & Configuración**  
-  - [Instrucciones de ejecución](./Repository)  
+- **Repository & Configuration**  
+  - [Execution Instructions](./Repository)  
 
-- **Video de la entrega**  
-  - [Presentación en YouTube](./Video)  
+- **Deliverable Video**  
+  - [YouTube Presentation](./Video)  
 
-- **Gestión del proyecto**  
-  - [Reuniones semanales](./Project-Management)  
-  - [Retrospectivas de Sprint](./Project-Management)  
-  - [Historias de usuario y responsables](./Project-Management)  
+- **Project Management**  
+  - [Weekly Meetings](./Project-Management)  
+  - [Sprint Retrospectives](./Project-Management)  
+  - [User Stories and Responsibilities](./Project-Management)  
 
 ---
 
-## 👥 Equipo de trabajo
-- Juan Simón Ospina 
-- Sebastián Durán 
+## 👥 Team Members
+- Juan Simón Ospina  
+- Sebastián Durán  
 - Juan José Gámez  
-- Juan Manuel Lopera
+- Juan Manuel Lopera  
 - Samuel  
