@@ -25,11 +25,11 @@ This project consists of a **custom clothing e-commerce web application**, where
 - **Mockups**  
   - [Main Screens](./MOCKUPS)  
 
-- **Repository & Configuration**  
-  - [Execution Instructions](./Repository)  
+- **Repository**  
+  - [Execution Instructions](https://github.com/sduranf/P1---tiendaPRO777.git)  
 
 - **Deliverable Video**  
-  - [YouTube Presentation](./Video)  
+  - [YouTube Presentation](https://youtu.be/LQkf6znUiek?si=AlbdYAk9nbi3Ce23)  
 
 - **Project Management**  
   - [Weekly Meetings](./Project-Management)  
