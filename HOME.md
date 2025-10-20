@@ -2,7 +2,7 @@
 ## Deliverable
 
 Welcome to the wiki of our project developed as part of the course **Proyecto Integrador 1**, Universidad EAFIT.  
-Here you will find all the information related to the design, architecture, and progress of the application for Deliverable #2.
+Here you will find all the information related to the design, architecture, and progress of the application for the different asked deliveries.
 
 ---
 
