@@ -38,7 +38,7 @@ This project consists of a **custom clothing e-commerce web application**, where
   - [YouTube Presentation](https://youtu.be/LQkf6znUiek?si=AlbdYAk9nbi3Ce23)  
 
 - **Project Management**  
-  - [Weekly Meetings](./Project-Management)  
+  - [Weekly Meetings](https://github.com/sduranf/P1---tiendaPRO777/wiki/PROJECT-MANAGEMENT#sprint-retrospectives)  
   - [Sprint Retrospectives](https://github.com/sduranf/P1---tiendaPRO777/wiki/PROJECT-MANAGEMENT#sprint-retrospectives)  
 
 ---
