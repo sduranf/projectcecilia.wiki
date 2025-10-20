@@ -39,8 +39,7 @@ This project consists of a **custom clothing e-commerce web application**, where
 
 - **Project Management**  
   - [Weekly Meetings](./Project-Management)  
-  - [Sprint Retrospectives](./Project-Management)  
-  - [User Stories and Responsibilities](./Project-Management)  
+  - [Sprint Retrospectives](https://github.com/sduranf/P1---tiendaPRO777/wiki/PROJECT-MANAGEMENT#sprint-retrospectives)  
 
 ---
 
