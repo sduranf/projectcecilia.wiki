@@ -25,6 +25,9 @@ This project consists of a **custom clothing e-commerce web application**, where
 - **Usability and Acceptance Testing Plan**
   - [Main Points](https://github.com/sduranf/P1---tiendaPRO777/wiki/USABILITY-AND-ACCEPTANCE-TESTING-PLAN)
 
+- **Corporate Image**
+  - [Identity of our Brand]()
+
 - **Mockups**  
   - [Main Screens](./MOCKUPS)  
 
