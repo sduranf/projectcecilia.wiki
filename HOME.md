@@ -23,7 +23,7 @@ This project consists of a **custom clothing e-commerce web application**, where
   - [Data Model](./ARCHITECTURE&DATA)  
 
 - **Usability and Acceptance Testing Plan**
-  - [Main Points]()
+  - [Main Points](https://github.com/sduranf/P1---tiendaPRO777/wiki/USABILITY-AND-ACCEPTANCE-TESTING-PLAN)
 
 - **Mockups**  
   - [Main Screens](./MOCKUPS)  
