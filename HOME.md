@@ -46,6 +46,6 @@ This project consists of a **custom clothing e-commerce web application**, where
 ## 👥 Team Members
 - Juan Simón Ospina  
 - Sebastián Durán  
-- Juan José G[omez  
+- Juan José Gómez  
 - Juan Manuel Lopera  
 - Samuel Henao
