@@ -22,6 +22,9 @@ This project consists of a **custom clothing e-commerce web application**, where
   - [Component Diagram](./ARCHITECTURE&DATA)  
   - [Data Model](./ARCHITECTURE&DATA)  
 
+- **Usability and Acceptance Testing Plan**
+  - [Main Points]()
+
 - **Mockups**  
   - [Main Screens](./MOCKUPS)  
 
@@ -41,6 +44,6 @@ This project consists of a **custom clothing e-commerce web application**, where
 ## 👥 Team Members
 - Juan Simón Ospina  
 - Sebastián Durán  
-- Juan José Gámez  
+- Juan José G[omez  
 - Juan Manuel Lopera  
-- Samuel  
+- Samuel Henao
