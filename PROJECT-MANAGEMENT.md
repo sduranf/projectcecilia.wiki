@@ -2,7 +2,7 @@
 
 ## **Weekly Meetings**
 
-### **Week 1, working on the sprint for delivery 3:**
+### **Working on the sprint for delivery 3:**
 
 * **Juan Simón Ospina**
 - What did I do last week: Created the visualization of the clothes in the home page.
@@ -23,28 +23,6 @@
 * **Samuel Henao**
 - What did I do last week: Create the sign in system for users to create their accounts.
 - What will I do this week: I will start working on the structure of the AI service.
-
-### **Week 2, working on the sprint for delivery 3:**
-
-* **Juan Simón Ospina**
-- What did I do last week: 
-- What will I do this week:
-
-* **Sebastián Durán** 
-- What did I do last week:
-- What will I do this week:
-
-* **Juan José Gómez**
-- What did I do last week:
-- What will I do this week:
-
-* **Juan Manuel Lopera** 
-- What did I do last week:
-- What will I do this week:
-
-* **Samuel Henao**
-- What did I do last week:
-- What will I do this week:
 
 ---
 
