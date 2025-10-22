@@ -50,10 +50,10 @@ The test will be recorded using screen capture, either with **OBS Studio** or an
 
 ## **7. Results and Analysis**
 
-> *[Summarize the outcomes of the usability tests. Include success rates, completion times, observed difficulties, and notable comments. Analyze the data to identify usability problems, acceptance gaps, or areas for improvement.]*
+The system was responsive to the petitions done by the user, being particularly quick when it came to regular petitions like adding products to the cart or paying for the products in this. AI petitions where the ones that took the longest, but this was inevitable due to the limitations presented by current technologies. There could be areas for improvement when it comes to the sorting of the available clothing in the store, and making more specific petition regulations for the AI.
 
 ---
 
 ## **8. Comments and Conclusions**
 
-> *[Provide the team’s reflection on the results. Explain what changes or improvements will be implemented based on user feedback.]*
+Our reflection is pretty much that we could implement the proposed elements of the system during this sprint, and the areas for improvement come mainly from quality of life aspects in our system. Based on user feedback, we should make it simpler for a person to view their previous purchases.
